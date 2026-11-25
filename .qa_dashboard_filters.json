@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "presets": {
+    "Resi_XLE": {
+      "group": "Resi",
+      "track": "XLE",
+      "project_id": 26100,
+      "components": [
+        "BBS_XLE"
+      ],
+      "cycle_keys": [],
+      "cycle_labels": [],
+      "case_labels": [],
+      "sanity_labels": [
+        "P0_XLE"
+      ],
+      "regression_labels": [
+        "P1_XLE",
+        "P2_XLE",
+        "P3_XLE"
+      ],
+      "execution_type": "Both"
+    }
+  }
+}

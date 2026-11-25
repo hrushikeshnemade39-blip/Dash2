@@ -1,0 +1,5 @@
+.venv*/
+__pycache__/
+*.py[cod]
+config.py
+.qa_dashboard_filters.json
